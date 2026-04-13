@@ -1,0 +1,24 @@
+{
+  "id": "workspace-shower",
+  "name": "Workspace Shower",
+  "version": "1.0.0",
+  "minNoctaliaVersion": "4.6.6",
+  "author": "Local Plugin",
+  "license": "MIT",
+  "description": "A bar workspace switcher that bolds the active workspace and marks it with an underline.",
+  "tags": [
+    "Bar",
+    "Utility",
+    "Workspace"
+  ],
+  "entryPoints": {
+    "main": "Main.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "defaultSettings": {}
+  }
+}

@@ -1,0 +1,41 @@
+Generated: 2026-04-14T01:33:54+05:30
+
+[AppImages]
+fluxer-stable-0.0.8-x86_64.AppImage
+helium.appimage
+neovide.appimage
+obsidian.appimage
+onlyoffice_desktop_editors.appimage
+sioyek.appimage
+t3_code_alpha.appimage
+vesktop.appimage
+vicinae.appimage
+zen_browser.appimage
+
+[Flatpaks]
+com.github.PintaProject.Pinta - Pinta (fedora)
+com.github.flxzt.rnote - Rnote (flathub)
+com.github.tchx84.Flatseal - Flatseal (flathub)
+com.spotify.Client - Spotify (flathub)
+com.stremio.Stremio - Stremio (flathub)
+it.mijorus.gearlever - Gear Lever (flathub)
+org.kde.iconexplorer - Icon Explorer (flathub)
+
+[Native packages]
+# Curated user-facing native apps; excludes libraries and system components.
+btop-1.4.6-1.fc43.x86_64
+code-1.115.0-1775600402.el8.x86_64
+fastfetch-2.60.0-1.fc43.x86_64
+fuzzel-1.14.0-1.fc43.x86_64
+ghostty-1.3.1-1.fc43.x86_64
+gnome-boxes-49.1-1.fc43.x86_64
+gnome-disk-utility-46.1-3.fc43.x86_64
+nautilus-49.5-1.fc43.x86_64
+neovim-0.11.6-1.fc43.x86_64
+niri-25.11-1.fc43.x86_64
+nnn-5.2-1.fc43.x86_64
+noctalia-shell-4.7.5-1.fc43.x86_64
+nwg-look-1.0.6-1.fc43.x86_64
+qt6ct-0.11-13.20250907git23a985f.fc43.x86_64
+wezterm-20260401_005413_8676ac8c-0.x86_64
+yazi-26.1.22-2.fc43.x86_64

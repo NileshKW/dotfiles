@@ -1,0 +1,19 @@
+{
+  "id": "album-art-box",
+  "name": "Album Art Box",
+  "version": "1.0.0",
+  "minNoctaliaVersion": "4.6.6",
+  "author": "OpenAI Codex",
+  "license": "MIT",
+  "description": "Album-art-only desktop widget in a rounded square box.",
+  "tags": ["Desktop", "Music"],
+  "entryPoints": {
+    "desktopWidget": "DesktopWidget.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "defaultSettings": {}
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "builtin-calendar-box",
+  "name": "Built-in Calendar Box",
+  "version": "1.0.0",
+  "minNoctaliaVersion": "4.6.6",
+  "author": "OpenAI Codex",
+  "license": "MIT",
+  "description": "Rounded desktop calendar styled after Noctalia's built-in calendar cards.",
+  "tags": ["Desktop", "Utility"],
+  "entryPoints": {
+    "desktopWidget": "DesktopWidget.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "defaultSettings": {}
+  }
+}
